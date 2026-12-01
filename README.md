@@ -15,7 +15,10 @@ please check the [original controller repo](https://github.com/rhyst/linak-contr
 ## Usage
 
 1. configure the presets you want to select from, inside `config/config.yml`
-2. copy `src/scripts` somewhere on your machine
+2. update `launchagent/com.user.linak-server.plist`
+   - copy it to `~/Library/LaunchAgents/com.user.linak-server.plist`
+   - load it via `launchctl load ~/Library/LaunchAgents/com.user.linak-server.plist`
+3. copy `src/scripts` somewhere on your machine
     - update all the `path/to` inside `src/scripts/levels.py` with the correct path
     - next create a shortcut or some file that run the `levels.py` file
 
@@ -23,7 +26,8 @@ please check the [original controller repo](https://github.com/rhyst/linak-contr
         python path\to\levels.py
         ```
 
-3. if everything is done correctly, running the previous command above should show up a popup with the presets as buttons to chose from.
+4. if everything is done correctly, running the previous command/shortcut should show up a popup with the presets as buttons to chose from.
+
 
 ### Limitations
 

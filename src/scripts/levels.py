@@ -1,5 +1,7 @@
 import config
+import json
 import os
+import urllib.request
 import yaml
 import tkinter as tk
 import tkinter.font as fnt
@@ -30,7 +32,7 @@ def run_command(level):
 
     if config.os_is("Darwin"):  # mac
         config.run_shell(
-            "~/.local/bin/linak-controller --move-to " + level
+            "~/.local/bin/linak-controller --forward --move-to " + level
         )
     elif config.os_is("Windows"):
         config.run_shell(
